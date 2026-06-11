@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LULU Cold Brew — премиальный холодный кофе для вашего бизнеса. Натуральный состав, без сахара, маржинальность более 50%. Доставка по всей России.">
+    <meta property="og:title" content="LULU Cold Brew — Холодный кофе для вашего бизнеса">
+    <meta property="og:description" content="Премиальный холодный кофе для кафе, ресторанов и магазинов. Натуральный состав, без сахара, маржинальность более 50%.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="og-image.jpg">
+    <title>LULU Cold Brew — Премиальный холодный кофе для вашего бизнеса</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Swiper.js (слайдер отзывов) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- AOS (анимации при скролле) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">LULU</span>
+                <span class="logo-sub">Cold Brew</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about">О продукте</a>
+                <a href="#about-company">О нас</a>
+                <a href="#flavors">Вкусы</a>
+                <a href="#benefits">Преимущества</a>
+                <a href="#branding">Брендирование</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <button class="nav-cta btn btn-orange">Сотрудничество</button>
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">
+                <span class="logo-text">LULU</span>
+                <span class="logo-sub">Cold Brew</span>
+            </a>
+            <button class="close-btn" id="closeBtn" aria-label="Закрыть меню">✕</button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#about">О продукте</a>
+            <a href="#about-company">О нас</a>   
+            <a href="#flavors">Вкусы</a>
+            <a href="#benefits">Преимущества</a>
+            <a href="#branding">Брендирование</a>
+            <a href="#geography">География</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacts">Контакты</a>
+        </div>
+        <button class="btn btn-orange mobile-cta">Оставить заявку</button>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">B2B — Оптовые поставки</span>
+                <h1 class="hero-title">
+                    ХОЛОДНЫЙ КОФЕ<br>
+                    <span class="orange-text">ДЛЯ ВАШЕГО</span><br>
+                    БИЗНЕСА
+                </h1>
+                <p class="hero-desc">
+                    Премиальный готовый Cold Brew без сахара. Натуральный состав. 
+                    Маржинальность для партнёров — более 50%. Доставка по всей России.
+                </p>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <span class="hero-feature-icon">✓</span>
+                        <span>Натуральный состав</span>
+                    </div>
+                    <div class="hero-feature">
+                        <span class="hero-feature-icon">✓</span>
+                        <span>Без сахара</span>
+                    </div>
+                    <div class="hero-feature">
+                        <span class="hero-feature-icon">✓</span>
+                        <span>Маржинальность 50%+</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-orange btn-lg">Получить условия сотрудничества</button>
+                    <button class="btn btn-outline btn-lg">Связаться в Telegram</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-product-wrapper">
+                    <div class="hero-product-glow"></div>
+                    <div class="hero-product-bg"></div>
+                    <img src="https://placehold.co/400x700/18396e/1a1a1a?text=LULU+Cold+Brew&font=playfair-display" alt="LULU Cold Brew" class="hero-product">
+                    <div class="hero-coffee-beans">
+                        <div class="bean bean-1"></div>
+                        <div class="bean bean-2"></div>
+                        <div class="bean bean-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Листайте вниз</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-label">О продукте</div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Что такое <span class="orange-text">Cold Brew</span>?</h2>
+                    <p class="about-text">
+                        Cold Brew — это не просто холодный кофе. Это особый метод холодного 
+                        заваривания, который раскрывает мягкий, насыщенный вкус без горечи 
+                        и кислоты. Наш напиток настаивается 20+ часов, сохраняя все полезные 
+                        свойства и натуральный аромат кофейных зёрен.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <span>🌱</span>
+                            </div>
+                            <div class="about-feature-text">
+                                <h4>100% натуральный состав</h4>
+                                <p>Только кофе и вода — без консервантов, красителей и ароматизаторов</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <span>🚫</span>
+                            </div>
+                            <div class="about-feature-text">
+                                <h4>Без сахара</h4>
+                                <p>Идеально для тех, кто следит за здоровьем и предпочитает натуральный вкус</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <span>⚡</span>
+                            </div>
+                            <div class="about-feature-text">
+                                <h4>Готов к употреблению</h4>
+                                <p>Открыл и наслаждайся — не требует варки, заваривания или дополнительных ингредиентов</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-glow"></div>
+                        <img src="https://placehold.co/600x700/1a3d72/18396e?text=Cold+Brew&font=playfair-display" alt="Cold Brew процесс" class="about-image">
+                        <div class="about-image-decor">
+                            <div class="decor-circle"></div>
+                            <div class="decor-circle decor-circle-2"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About company -->
+    <section class="about section" id="about-company">
+        <div class="container">
+            <div class="section-label">О компании</div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Сеть T9 начинается с южного Дагестана — <span class="orange-text"> места, 
+                        где энергия природы и ритм жизни рождают сильные идеи.</span></h2>
+                    <p class="about-text">
+                        Наше первое камерное производство: небольшая команда 
+                        и стремление создать напитки нового уровня — функциональные и натуральные по составу.
+                    </p>
+                    <p class="about-text">
+                        Расширение границ: увеличили мощности, усилили контроль качества и сделали так, чтобы напитки 
+                        Т9 Drinks были доступны и неизменно вкусны в самом сердце страны и с доставкой в регионы.
+                    </p>
+                    <p class="about-text">
+                        Но главное мы сохранили: подход, в котором качество стоит выше объёма, 
+                        а каждая партия — результат внимательной работы и точной технологии.
+                    </p>
+
+                    <h2 class="section-title">Сегодня Т9 drinks —  <span class="orange-text"> это автономная часть сети. Мы начали с cold brew, 
+                        а сейчас создаём целую линейку напитков без сахара и вредных добавок(SOON).</span></h2>
+
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <span>🏭</span>
+                            </div>
+                            <div class="about-feature-text">
+                                <h4>Собственное производство</h4>
+                                <p>Современное оборудование и строгий контроль качества на всех этапах производства</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <span>📍</span>
+                            </div>
+                            <div class="about-feature-text">
+                                <h4>Федеральный охват</h4>
+                                <p>Работаем с партнёрами от Калининграда до Владивостока</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <span>🤝</span>
+                            </div>
+                            <div class="about-feature-text">
+                                <h4>Более 300 партнёров</h4>
+                                <p>Нам доверяют кофейни, рестораны, фитнес-клубы и магазины по всей России</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-glow"></div>
+                        <img src="https://placehold.co/600x700/1a3d72/18396e?text=O+NAS&font=playfair-display" alt="О компании LULU" class="about-image">
+                        <div class="about-image-decor">
+                            <div class="decor-circle"></div>
+                            <div class="decor-circle decor-circle-2"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Flavors Section -->
+    <section class="flavors section" id="flavors">
+        <div class="container">
+            <div class="section-label">Линейка вкусов</div>
+            <h2 class="section-title">4 вкуса <span class="orange-text">на любой</span> вкус</h2>
+            <p class="section-desc">Каждый вкус создан с учётом предпочтений ваших гостей</p>
+            <div class="flavors-grid">
+                <div class="flavor-card">
+                    <div class="flavor-image-wrapper">
+                        <div class="flavor-glow"></div>
+                        <img src="https://placehold.co/300x500/1a3d72/18396e?text=Classic&font=playfair-display" alt="Classic Cold Brew" class="flavor-image">
+                    </div>
+                    <div class="flavor-info">
+                        <h3 class="flavor-name">Classic</h3>
+                        <p class="flavor-desc">Классический холодный кофе с насыщенным вкусом и мягким послевкусием</p>
+                        <span class="flavor-tag">Хит продаж</span>
+                    </div>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image-wrapper">
+                        <div class="flavor-glow"></div>
+                        <img src="https://placehold.co/300x500/1f437a/18396e?text=Vanilla&font=playfair-display" alt="Vanilla Cold Brew" class="flavor-image">
+                    </div>
+                    <div class="flavor-info">
+                        <h3 class="flavor-name">Vanilla</h3>
+                        <p class="flavor-desc">Нежный вкус с натуральными нотками ванили. Без добавления сахара</p>
+                        <span class="flavor-tag">Рекомендуем</span>
+                    </div>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image-wrapper">
+                        <div class="flavor-glow"></div>
+                        <img src="https://placehold.co/300x500/112a52/18396e?text=Caramel&font=playfair-display" alt="Caramel Cold Brew" class="flavor-image">
+                    </div>
+                    <div class="flavor-info">
+                        <h3 class="flavor-name">Caramel</h3>
+                        <p class="flavor-desc">Соблазнительный карамельный вкус без сахара. Идеальный баланс сладости и кофе</p>
+                        <span class="flavor-tag">Новинка</span>
+                    </div>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-image-wrapper">
+                        <div class="flavor-glow"></div>
+                        <img src="https://placehold.co/300x500/1f437a/18396e?text=Mocha&font=playfair-display" alt="Mocha Cold Brew" class="flavor-image">
+                    </div>
+                    <div class="flavor-info">
+                        <h3 class="flavor-name">Mocha</h3>
+                        <p class="flavor-desc">Насыщенный кофе с оттенками какао. Натуральный состав без сахара</p>
+                        <span class="flavor-tag">Премиум</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits section" id="benefits">
+        <div class="container">
+            <div class="section-label">Преимущества</div>
+            <h2 class="section-title">Почему выбирают <span class="orange-text">LULU</span></h2>
+            <p class="section-desc">Всё, что нужно для успешного старта и долгосрочного сотрудничества</p>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M32 8L40 24L56 26L44 38L48 54L32 46L16 54L20 38L8 26L24 24L32 8Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Маржинальность 50%+</h3>
+                    <p class="benefit-desc">Высокая прибыль для вашего бизнеса при минимальных усилиях</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <rect x="8" y="16" width="48" height="36" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M8 28H56" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 8L32 16L40 8" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Брендирование бутылок</h3>
+                    <p class="benefit-desc">Нанесём ваш логотип на каждую бутылку. Минимальный тираж — от 1000 шт.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="20" cy="44" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <circle cx="44" cy="44" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M28 44H36" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 32C12 20 20 12 32 12C44 12 52 20 52 32" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Доставка по всей России</h3>
+                    <p class="benefit-desc">Работаем со всеми регионами от Калининграда до Владивостока</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M8 48L32 8L56 48H8Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <circle cx="32" cy="32" r="4" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Натуральный продукт</h3>
+                    <p class="benefit-desc">Только кофе и вода. Без сахара, консервантов и искусственных добавок</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M22 32L30 40L42 26" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Поддержка партнёров</h3>
+                    <p class="benefit-desc">Персональный менеджер, маркетинговые материалы и консультации 24/7</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M8 32H56" stroke="currentColor" stroke-width="2"/>
+                            <path d="M32 8L32 56" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="16" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Эксклюзив по региону</h3>
+                    <p class="benefit-desc">Возможность эксклюзивного сотрудничества при крупных объёмах</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branding Section -->
+    <section class="branding section" id="branding">
+        <div class="container">
+            <div class="section-label">Брендирование</div>
+            <div class="branding-grid">
+                <div class="branding-content">
+                    <h2 class="section-title">Ваш логотип <span class="orange-text">на каждой</span> бутылке</h2>
+                    <p class="branding-text">
+                        Предлагаем услугу брендирования бутылок под логотип вашего заведения. 
+                        Это повышает узнаваемость бренда, создаёт премиальный имидж 
+                        и выделяет вас среди конкурентов.
+                    </p>
+                    <ul class="branding-list">
+                        <li>
+                            <span class="branding-check">✓</span>
+                            Нанесение логотипа любой сложности
+                        </li>
+                        <li>
+                            <span class="branding-check">✓</span>
+                            Минимальный тираж — от 1 000 бутылок
+                        </li>
+                        <li>
+                            <span class="branding-check">✓</span>
+                            Стойкие к истиранию материалы
+                        </li>
+                        <li>
+                            <span class="branding-check">✓</span>
+                            Дизайн-макет бесплатно
+                        </li>
+                    </ul>
+                    <button class="btn btn-orange">Узнать условия брендирования</button>
+                </div>
+                <div class="branding-visual">
+                    <div class="branding-showcase">
+                        <div class="branding-bottle branding-bottle-1">
+                            <img src="https://placehold.co/200x400/18396e/ffffff?text=LOGO&font=playfair-display" alt="Пример брендирования 1">
+                        </div>
+                        <div class="branding-bottle branding-bottle-2">
+                            <img src="https://placehold.co/200x400/1f4a8a/ffffff?text=LOGO&font=playfair-display" alt="Пример брендирования 2">
+                        </div>
+                        <div class="branding-bottle branding-bottle-3">
+                            <img src="https://placehold.co/200x400/112a52/ffffff?text=LOGO&font=playfair-display" alt="Пример брендирования 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Geography Section -->
+    <section class="geography section" id="geography">
+        <div class="container">
+            <div class="section-label">География</div>
+            <h2 class="section-title">Мы работаем <span class="orange-text">по всей</span> России</h2>
+            <p class="section-desc">Наши партнёры в более чем 50 городах от Калининграда до Владивостока</p>
+            <div class="map-container">
+                <div class="map-wrapper">
+                    <!-- Russia SVG Map -->
+                    <svg class="russia-map" viewBox="0 0 1000 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M100 300 Q200 150 350 120 Q500 90 600 100 Q700 110 750 150 Q800 190 850 200 Q900 210 950 250 L920 350 Q850 400 750 420 Q650 440 500 450 Q350 460 250 430 Q150 400 100 350 Z" stroke="#18396e" stroke-width="1.5" fill="rgba(24,57,110,0.05)" class="map-outline"/>
+                        <!-- City dots -->
+                        <circle cx="200" cy="350" r="6" fill="#18396e" class="map-dot"/>
+                        <circle cx="350" cy="280" r="5" fill="#18396e" class="map-dot"/>
+                        <circle cx="450" cy="250" r="4" fill="#18396e" class="map-dot"/>
+                        <circle cx="550" cy="230" r="5" fill="#18396e" class="map-dot"/>
+                        <circle cx="650" cy="250" r="4" fill="#18396e" class="map-dot"/>
+                        <circle cx="750" cy="280" r="5" fill="#18396e" class="map-dot"/>
+                        <circle cx="820" cy="300" r="4" fill="#18396e" class="map-dot"/>
+                        <circle cx="880" cy="320" r="3" fill="#18396e" class="map-dot"/>
+                        <circle cx="300" cy="350" r="4" fill="#18396e" class="map-dot"/>
+                        <circle cx="400" cy="380" r="3" fill="#18396e" class="map-dot"/>
+                        <circle cx="500" cy="370" r="4" fill="#18396e" class="map-dot"/>
+                        <circle cx="600" cy="360" r="3" fill="#18396e" class="map-dot"/>
+                        <circle cx="700" cy="380" r="4" fill="#18396e" class="map-dot"/>
+                        <circle cx="780" cy="370" r="3" fill="#18396e" class="map-dot"/>
+                    </svg>
+                    <div class="map-pulse pulse-1"></div>
+                    <div class="map-pulse pulse-2"></div>
+                    <div class="map-pulse pulse-3"></div>
+                </div>
+            </div>
+            <div class="geo-stats">
+                <div class="geo-stat">
+                    <span class="geo-stat-number">50+</span>
+                    <span class="geo-stat-label">Городов присутствия</span>
+                </div>
+                <div class="geo-stat">
+                    <span class="geo-stat-number">300+</span>
+                    <span class="geo-stat-label">Точек продаж</span>
+                </div>
+                <div class="geo-stat">
+                    <span class="geo-stat-number">100%</span>
+                    <span class="geo-stat-label">Покрытие РФ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-label">Отзывы</div>
+            <h2 class="section-title">Нам доверяют <span class="orange-text">партнёры</span></h2>
+            <div class="reviews-slider">
+                <div class="reviews-track">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Отличный продукт! Наши гости в восторге от Cold Brew. Особенно радует, что напиток без сахара — это то, что сейчас нужно. Планируем увеличивать объёмы заказов."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">А</div>
+                            <div class="review-info">
+                                <span class="review-name">Алексей</span>
+                                <span class="review-org">Кофейня "Bean", Москва</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Сотрудничаем с LULU уже полгода. Очень довольны качеством и сервисом. Брендированные бутылки с нашим логотипом — отличный маркетинговый ход."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">Е</div>
+                            <div class="review-info">
+                                <span class="review-name">Елена</span>
+                                <span class="review-org">Сеть кофеен "Coffee Lab", СПб</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Продукт превзошёл ожидания. Высокая маржинальность, быстрая доставка, отличная поддержка. Рекомендуем всем коллегам по рынку."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">Д</div>
+                            <div class="review-info">
+                                <span class="review-name">Дмитрий</span>
+                                <span class="review-org">Restaurant Group, Казань</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Брендирование бутылок под наш логотип — это просто бомба! Гости часто фотографируют и отмечают нас в соцсетях. Отличная реклама."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">М</div>
+                            <div class="review-info">
+                                <span class="review-name">Мария</span>
+                                <span class="review-org">Фитнес-клуб "FitLife", Екатеринбург</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reviews-controls">
+                    <button class="review-btn review-prev" aria-label="Предыдущий отзыв">←</button>
+                    <div class="review-dots">
+                        <span class="review-dot active"></span>
+                        <span class="review-dot"></span>
+                        <span class="review-dot"></span>
+                        <span class="review-dot"></span>
+                    </div>
+                    <button class="review-btn review-next" aria-label="Следующий отзыв">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documents Section -->
+    <section class="docs section" id="docs">
+        <div class="container">
+            <div class="section-label">Документы</div>
+            <h2 class="section-title">Документы и <span class="orange-text">сертификаты</span></h2>
+            <p class="section-desc">Вся необходимая документация для начала сотрудничества</p>
+            <div class="docs-grid">
+                <div class="doc-card">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="4" width="32" height="40" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M16 16H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 24H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 32H28" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h4>Декларация соответствия</h4>
+                    <p>PDF, 2.4 MB</p>
+                    <a href="#" class="doc-link">Открыть →</a>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="4" width="32" height="40" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M16 16H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 24H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 32H28" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h4>Сертификат качества</h4>
+                    <p>PDF, 1.8 MB</p>
+                    <a href="#" class="doc-link">Открыть →</a>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="4" width="32" height="40" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M16 16H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 24H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 32H28" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h4>Разрешительная документация</h4>
+                    <p>PDF, 3.1 MB</p>
+                    <a href="#" class="doc-link">Открыть →</a>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="4" width="32" height="40" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M16 16H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 24H32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 32H28" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h4>Протокол испытаний</h4>
+                    <p>PDF, 1.5 MB</p>
+                    <a href="#" class="doc-link">Открыть →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="steps section" id="steps">
+        <div class="container">
+            <div class="section-label">Этапы работы</div>
+            <h2 class="section-title">Как начать <span class="orange-text">сотрудничество</span></h2>
+            <div class="steps-timeline">
+                <div class="step-item">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Заявка</h3>
+                        <p>Оставьте заявку на сайте — это займёт не больше минуты</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Консультация</h3>
+                        <p>Мы свяжемся с вами в течение 2 часов, ответим на все вопросы</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Согласование условий</h3>
+                        <p>Обсуждаем объёмы, цены, условия брендирования и доставки</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Отгрузка продукции</h3>
+                        <p>Производим и отправляем заказ в любой регион России</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Начало продаж</h3>
+                        <p>Получаете прибыль с первой партии. Мы на связи для поддержки</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section-label">FAQ</div>
+            <h2 class="section-title">Часто задаваемые <span class="orange-text">вопросы</span></h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какой минимальный объём заказа?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Минимальный объём заказа — 1 паллета (60 коробок по 12 бутылок). Для брендирования — от 1 000 бутылок.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какие сроки доставки?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Срок доставки зависит от региона и составляет от 3 до 14 дней. Отгрузка производится в течение 5 рабочих дней после оплаты.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Как работает брендирование бутылок?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Вы предоставляете логотип, мы разрабатываем макет и наносим его на бутылки методом шелкографии. Минимальный тираж — 1 000 штук.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Работаете ли вы по регионам?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да, мы доставляем продукцию во все регионы России. При крупных объёмах возможно эксклюзивное сотрудничество по региону.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какие документы вы предоставляете?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Мы предоставляем полный пакет документов: декларацию соответствия, сертификат качества, договор поставки и счёт-фактуру.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-final section" id="cta-final">
+        <div class="container">
+            <div class="cta-final-wrapper">
+                <div class="cta-final-glow"></div>
+                <h2 class="cta-final-title">Готовы начать <span class="orange-text">зарабатывать</span> с LULU?</h2>
+                <p class="cta-final-desc">Оставьте заявку прямо сейчас и получите персональное коммерческое предложение с выгодными условиями</p>
+                <button class="btn btn-orange btn-lg">Оставить заявку</button>
+                <div class="cta-final-links">
+                    <a href="#" class="cta-social">Telegram</a>
+                    <a href="#" class="cta-social">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts & Form Section -->
+    <section class="contacts section" id="contacts">
+        <div class="container">
+            <div class="section-label">Контакты</div>
+            <div class="contacts-grid">
+                <div class="contacts-info">
+                    <h2 class="section-title">Свяжитесь <span class="orange-text">с нами</span></h2>
+                    <p class="contacts-desc">Заполните форму, и мы свяжемся с вами в ближайшее время</p>
+                    <div class="contacts-social">
+                        <a href="#" class="social-btn">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        </a>
+                        <a href="#" class="social-btn">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Компания">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Город">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-input" placeholder="Телефон" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input form-textarea" placeholder="Комментарий"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-orange btn-lg form-submit">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">LULU</span>
+                    <span class="logo-sub">Cold Brew</span>
+                </a>
+                <p class="footer-text">Премиальный холодный кофе для вашего бизнеса</p>
+            </div>
+            <div class="footer-links">
+                <h4>Разделы</h4>
+                <a href="#about">О продукте</a>
+                <a href="#flavors">Вкусы</a>
+                <a href="#benefits">Преимущества</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <div class="footer-contacts">
+                <h4>Контакты</h4>
+                <a href="https://t.me/lulucoffeebot" class="footer-contact">Telegram</a>
+                <a href="#" class="footer-contact">WhatsApp</a>
+                <p class="footer-contact">Россия</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2024 LULU Cold Brew. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+    
+
+
+</body>
+</html>
